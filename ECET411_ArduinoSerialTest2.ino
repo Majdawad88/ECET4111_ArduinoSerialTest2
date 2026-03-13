@@ -1,5 +1,6 @@
 ///////////////////////////////////////////////////////////////////
 // Arduino side: reads from Serial and echoes back
+// git clone https://github.com/Majdawad88/ECET4111_ArduinoSerialTest2.git
 void setup() {
   Serial.begin(9600);
   // Optional: give some startup message
@@ -21,3 +22,4 @@ void loop() {
   // e.g., read sensors and send data periodically
 }
 ////////////////////////////////////////////////////////////////////////////////
+
